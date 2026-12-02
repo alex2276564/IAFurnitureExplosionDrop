@@ -60,7 +60,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-[Alex] - [https://github.com/alex2276564]
+Alex: <https://github.com/alex2276564>
 
 ## 🤝 Contributing
 
